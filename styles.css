@@ -24,7 +24,7 @@ body {
 }
 
 .card {
-    background-color: #f2f1ed;
+    background-color: #ccccea;
     border-radius: 12px;
     padding: 40px 32px;
     width: 320px;
@@ -76,7 +76,7 @@ body {
 
 .download-button {
     width: fit-content;
-    background-color: #e6e5e0;
+    background-color: #a8a8ef;
     border: none;
     border-radius: 999px;
     padding: 14px 24px;
